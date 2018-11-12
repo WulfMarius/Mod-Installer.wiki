@@ -63,7 +63,7 @@ The releases in a description can all belong to the same mod or to different mod
 
 * `url` - The URL where the asset can be downloaded
 * `targetDirectory` - The directory where the file must be installed. This must be directory relative to "mods/". Absolute paths or paths that end up being outside of "mods/" are not support and cause the Mod-Installer to ignore this asset.
-* `type` - Can be used to denote the type of the file. Currently only "zip" is supported, which will extract the contents of the zip (using "zipDirectory", if provided). Omit this value if to just copy the file.  
+* `type` - Can be used to denote the type of the file. Currently only "zip" is supported, which will extract the contents of the zip (using "zipDirectory", if provided). Omit this value to just copy the file.  
 A zip file without `"type": "zip"` will also just be copied and not extracted!
 * `zipDirectory` - The name of a directory inside the zip file to be extracted. If this is missing, the whole zip file will be extracted. Will be ignored, if "type" is not "zip".
 
