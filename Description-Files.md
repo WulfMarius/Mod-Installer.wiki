@@ -46,7 +46,7 @@ The releases in a description can all belong to the same mod or to different mod
 * `version` - The version of the release (a [semantic version](https://semver.org/), e.g. "1.4.2", leading "v" is allowed)
 * `author` - The author of the release
 * `description` - The description of the release.
-* `releaseDate` - The date when the release was created ([ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) day, e.g. "2018-07-28")
+* `releaseDate` - The date when the release was created ([ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) date, e.g. "2018-07-28")
 * `changes` - The changes made in the release.
 * `assets` - The assets of the release. Those are the individual files to be downloaded and installed.
 * `dependencies` - The names and versions of other mods and libraries this release depends on.
