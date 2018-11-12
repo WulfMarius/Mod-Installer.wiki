@@ -57,8 +57,8 @@ The releases in a description can all belong to the same mod or to different mod
     {
       "url": "Download URL of the file",
       "targetDirectory": "Target directory for installation",
-      "zipDirectory": "directory inside the zip file to be extracted",
-      "type": "The type of the file"
+      "type": "The type of the file",
+      "zipDirectory": "directory inside the zip file to be extracted"
     }
 
 * `url` - The URL where the asset can be downloaded
