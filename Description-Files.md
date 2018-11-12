@@ -27,6 +27,7 @@ The releases in a description can all belong to the same or different mods.
       "name": "Name of the release",
       "version": "Version of the release",
       "author": "Author of the release",
+      "description: "Description of the release",
       "releaseDate": "2018-11-12",
       "changes": "Changes made in the release",
       "assets": ...,
@@ -46,6 +47,7 @@ The releases in a description can all belong to the same or different mods.
 * `name` - The name of the release
 * `version` - The version of the release (a [semantic version](https://semver.org/), e.g. "1.4.2", leading "v" is allowed)
 * `author` - The author of the release
+* `description` - The description of the release.
 * `releaseDate` - The date when the release was created ([ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) day, e.g. "2018-07-28")
 * `changes` - The changes made in the release.
 * `assets` - The assets of the release. Those are the individual files to be downloaded and installed.
@@ -88,6 +90,7 @@ Definitions are URLs to other description files. Those description files will al
           "name": "Sample Mod",
           "version": "1.0.0",
           "author": "SampleAuthor",
+          "description": "A sample mod to explain description files.",
           "releaseDate": "2018-07-28",
           "changes": "Initial version",
           "dependencies": [
@@ -101,6 +104,7 @@ Definitions are URLs to other description files. Those description files will al
           "name": "Sample Mod",
           "version": "1.1.0",
           "author": "SampleAuthor",
+          "description": "A sample mod to explain description files.",
           "releaseDate": "2018-11-12",
           "changes": "New feature X and lots of bug fixes.",
           "dependencies": [
@@ -121,3 +125,10 @@ Definitions are URLs to other description files. Those description files will al
       ]
     }
 
+# Automatic Values
+
+Some values are part of releases and the description itself, e.g. `name`, `author`, `description`.  
+If those values are omitted at a release, the corresponding value from the description is used instead.
+
+This allows to define common values at the description level without having to repeat them for every release.  
+At the same time, a collection of releases from different mods can give each release its own description.
