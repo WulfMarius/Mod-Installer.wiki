@@ -80,9 +80,9 @@ Definitions are URLs to other description files. Those description files will al
 ## Full Example
     {
       "name": "Sample Mod",
-      "url": "https://github.com/SampleAuthor/SampleMod"
+      "url": "https://github.com/SampleAuthor/SampleMod",
       "description": "A sample mod to explain description files.",
-      "author": "SampleAuthor"
+      "author": "SampleAuthor",
       "releases": [
         {
           "name": "Sample Mod",
