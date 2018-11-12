@@ -19,7 +19,7 @@ These files contain all information about the mod that are required to display, 
 ## Releases
 
 Each individual release describes one version of a mod that can be downloaded and installed.  
-The releases in a description can all belong to the same or different mods.
+The releases in a description can all belong to the same mod or to different mods.
 
     {
       "name": "Name of the release",
