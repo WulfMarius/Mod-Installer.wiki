@@ -1,5 +1,3 @@
-# Description Reference
-
 Mods are added to the Mod-Installer by providing description files.  
 These files contain all information about the mod that are required to display, download and install them. 
 
