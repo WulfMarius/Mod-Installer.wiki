@@ -27,6 +27,7 @@ The releases in a description can all belong to the same mod or to different mod
       "author": "Author of the release",
       "description: "Description of the release",
       "releaseDate": "2018-11-12",
+      "compatibleWith": "V1.41",
       "changes": "Changes made in the release",
       "assets": ...,
       "dependencies": [
@@ -47,9 +48,10 @@ The releases in a description can all belong to the same mod or to different mod
 * `author` - The author of the release
 * `description` - The description of the release.
 * `releaseDate` - The date when the release was created ([ISO 8601](https://en.wikipedia.org/wiki/ISO_8601) date, e.g. "2018-07-28")
+* `compatibleWith` - *Optional* Version of TLD that this release is compatible with. (See [[Compatibility Check]])
 * `changes` - The changes made in the release.
 * `assets` - The assets of the release. Those are the individual files to be downloaded and installed.
-* `dependencies` - The names and versions of other mods and libraries this release depends on.
+* `dependencies` - *Optional* The names and versions of other mods and libraries this release depends on.
 
 
 ## Assets
